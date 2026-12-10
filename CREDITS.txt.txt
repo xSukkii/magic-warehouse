@@ -1,0 +1,41 @@
+MAGIC WAREHOUSE
+Version 0.1 — Credits
+
+GAME DEVELOPMENT
+Independent game development.
+Created using Godot Engine.
+
+ENVIRONMENT TEXTURES
+Screaming Brain Studios
+License: CC0 1.0 Universal
+
+SOUND EFFECTS
+RPG Audio — Kenney
+Music Jingles — Kenney
+https://www.kenney.nl/
+
+Tinysized SFX Library
+http://www.vehiclemusic.eu
+
+License: CC0 1.0 Universal
+
+BACKGROUND MUSIC
+Lo-Fi and Chill (Collection)
+Created by Holizna
+https://opengameart.org/content/lo-fi-and-chill-collection
+License: CC0 1.0 Universal
+
+GAME LOGO
+Created using OpenAI image generation.
+
+ASSET LICENSE INFORMATION
+https://creativecommons.org/publicdomain/zero/1.0/
+
+GAME ENGINE
+Godot Engine
+Licensed under the MIT License.
+https://godotengine.org/license/
+
+Special thanks to the artists, musicians, sound designers and open-source developers whose work helped make this game possible.
+
+Thank you for playing Magic Warehouse!
